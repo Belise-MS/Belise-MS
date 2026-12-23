@@ -34,20 +34,20 @@ SETUP:
 <tr>
 <td width="58%" valign="top">
 
-# Hi, I'm Simbi Belise.
+# Hey, I'm Simbi Belise 👋
 
-### I turn curious ideas into useful technology.
+### I like turning "what if?" into "what if I actually built it?"
 
-I'm a multidisciplinary tech builder exploring the space between **software, embedded systems, and real-world problem solving**.
+I'm fascinated by the space where **code meets the real world**.
 
-I enjoy moving between layers of a project: understanding a problem, shaping the product, building the interface, connecting the logic, and figuring out how the whole system can work in the real world.
+One day, I might be deep in software logic; the next, exploring embedded systems, experimenting with an interface, or figuring out how to turn a random idea into something people can actually use.
 
-- Currently studying **Software Programming & Embedded Systems**
-- Exploring **Software development and connected devices**
-- Interested in **engineering, human-centred technology and innovation**
-- Based in **Rwanda**
+- 🫩 **Currently:** Software Programming & Embedded Systems @ Rwanda Coding Academy
+- 🏃‍♀️ **Exploring:** Software engineering, intelligent systems & connected devices
+- 🥹 **Drawn to:** Creative problem-solving, product thinking & unconventional ideas
+- 📍 **Building from:** Rwanda, with a global perspective
 
-**My operating principle:** build with purpose & improve through iteration.
+**Curiosity starts the project. Persistence gets it built.**
 
 </td>
 <td width="42%" valign="top">
