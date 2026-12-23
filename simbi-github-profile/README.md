@@ -210,12 +210,12 @@ An embedded robotics project exploring sensor feedback and self-balancing contro
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D141A&title_color=B6F36A&text_color=D5DED8&icon_color=B6F36A&ring_color=B6F36A&include_all_commits=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0D141A&title_color=B6F36A&text_color=D5DED8" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Belise-MS&show_icons=true&hide_border=true&bg_color=0D141A&title_color=B6F36A&text_color=D5DED8&icon_color=B6F36A&ring_color=B6F36A&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Belise-MS&layout=compact&hide_border=true&bg_color=0D141A&title_color=B6F36A&text_color=D5DED8" alt="Most used languages" />
 
 <br/>
 
-<img width="95%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D141A&ring=B6F36A&fire=B6F36A&currStreakLabel=B6F36A&sideLabels=D5DED8&dates=84939A&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+<img width="95%" src="https://streak-stats.demolab.com?user=Belise-MS&hide_border=true&background=0D141A&ring=B6F36A&fire=B6F36A&currStreakLabel=B6F36A&sideLabels=D5DED8&dates=84939A&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
 
 </div>
 
@@ -229,9 +229,8 @@ Have an interesting problem, a meaningful project, or an opportunity to collabor
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GITHUB-101820?style=for-the-badge&logo=github&logoColor=B6F36A)](https://github.com/YOUR_GITHUB_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-101820?style=for-the-badge&logo=linkedin&logoColor=B6F36A)](https://www.linkedin.com/in/YOUR_LINKEDIN/)
-[![Email](https://img.shields.io/badge/EMAIL-101820?style=for-the-badge&logo=gmail&logoColor=B6F36A)](mailto:YOUR_EMAIL@example.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-101820?style=for-the-badge&logo=github&logoColor=B6F36A)](https://github.com/Belise-MS)
+[![Email](https://img.shields.io/badge/EMAIL-101820?style=for-the-badge&logo=gmail&logoColor=B6F36A)](mailto:simbibelyze09@gmail.com)
 
 <br/>
 
