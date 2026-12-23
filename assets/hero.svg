@@ -1,46 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
-<title id="title">SIMBI.EXE — Beyond the Code</title>
-<desc id="desc">A dark cybernetic landing page header with lime green typography and technical grid details.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="570" viewBox="0 0 1200 570">
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#0A1016"/><stop offset="1" stop-color="#111D22"/>
-  </linearGradient>
-  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-    <path d="M34 0H0V34" fill="none" stroke="#B6F36A" stroke-opacity=".075" stroke-width="1"/>
-  </pattern>
-  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
-    <stop stop-color="#B6F36A" stop-opacity="0"/><stop offset=".5" stop-color="#B6F36A" stop-opacity=".75"/><stop offset="1" stop-color="#B6F36A" stop-opacity="0"/>
-  </linearGradient>
-  <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#121E24"/><stop offset="1" stop-color="#080D11"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="25"/></filter>
+ <style>
+ @keyframes float{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-12px) rotate(-8deg)}}
+ @keyframes blink{50%{opacity:0}}
+ @keyframes scan{0%{transform:translateY(-180px);opacity:0}20%{opacity:.5}100%{transform:translateY(260px);opacity:0}}
+ .window{animation:float 6s ease-in-out infinite;transform-origin:center}
+ .cursor{animation:blink 1s steps(2,end) infinite}
+ .scan{animation:scan 4s linear infinite}
+ </style>
 </defs>
-<rect width="1200" height="430" rx="22" fill="url(#bg)"/>
-<rect width="1200" height="430" rx="22" fill="url(#grid)"/>
-<circle cx="1000" cy="180" r="150" fill="#B6F36A" opacity=".08" filter="url(#soft)"/>
-<path d="M0 340H1200" stroke="#B6F36A" stroke-opacity=".18"/>
-<path d="M0 342H420" stroke="url(#glow)" stroke-width="2"/>
-<g font-family="monospace" fill="#A6B4B2" font-size="13" letter-spacing="2">
-  <text x="58" y="54">PERSONAL ENGINEERING INTERFACE</text>
-  <text x="1140" y="54" text-anchor="end" fill="#B6F36A">SYS.001 / ONLINE</text>
-  <text x="58" y="389">RWANDA</text>
-  <text x="1140" y="389" text-anchor="end">SOFTWARE × HARDWARE × IDEAS</text>
+<rect width="1200" height="570" rx="26" fill="url(#bg)"/>
+<circle cx="950" cy="270" r="230" fill="#B6F36A" opacity=".13" filter="url(#blur)"/>
+<path d="M40 45H1160" stroke="#2A3B40"/>
+<text x="48" y="30" fill="#91A39D" font-family="monospace" font-size="13" letter-spacing="3">SIMBI.EXE / PERSONAL BUILD ENVIRONMENT</text>
+<text x="52" y="142" fill="#B6F36A" font-family="monospace" font-size="17" letter-spacing="4">SOFTWARE · EMBEDDED · EXPERIMENTS</text>
+<text x="48" y="235" fill="#EAF1EC" font-family="Arial,sans-serif" font-size="78" font-weight="700">Ideas are</text>
+<text x="48" y="322" fill="#EAF1EC" font-family="Arial,sans-serif" font-size="78" font-weight="700">just the <tspan fill="#B6F36A">start.</tspan></text>
+<text x="53" y="380" fill="#B8C5C0" font-family="Arial,sans-serif" font-size="20">I build, break, learn, and build better.</text>
+<text x="53" y="421" fill="#87979B" font-family="monospace" font-size="14">SIMBI BELISE  /  RWANDA CODING ACADEMY</text>
+<g class="window">
+ <rect x="685" y="115" width="465" height="330" rx="18" fill="#000" opacity=".35"/>
+ <rect x="670" y="98" width="465" height="330" rx="18" fill="#111B20" stroke="#58706C" stroke-width="1.5"/>
+ <path d="M670 145H1135" stroke="#34464A"/>
+ <circle cx="697" cy="122" r="6" fill="#F27B75"/><circle cx="719" cy="122" r="6" fill="#E7C56A"/><circle cx="741" cy="122" r="6" fill="#B6F36A"/>
+ <text x="770" y="127" fill="#9AA9AE" font-family="monospace" font-size="13">simbi@studio:~</text>
+ <text x="700" y="190" fill="#B6F36A" font-family="monospace" font-size="17">$ whoami</text>
+ <text x="700" y="224" fill="#EAF1EC" font-family="monospace" font-size="19">Simbi Belise</text>
+ <text x="700" y="270" fill="#B6F36A" font-family="monospace" font-size="17">$ mission</text>
+ <text x="700" y="304" fill="#C2CEC9" font-family="monospace" font-size="16">make ideas tangible</text>
+ <text x="700" y="350" fill="#B6F36A" font-family="monospace" font-size="17">$ status</text>
+ <text x="700" y="384" fill="#C2CEC9" font-family="monospace" font-size="16">always building<span class="cursor">_</span></text>
+ <rect class="scan" x="680" y="150" width="445" height="2" fill="#B6F36A" opacity=".3"/>
 </g>
-<g transform="translate(850 100)" fill="none" stroke="#B6F36A" stroke-opacity=".55">
-  <circle cx="120" cy="105" r="102" stroke-dasharray="3 10"/>
-  <circle cx="120" cy="105" r="78" stroke-opacity=".25"/>
-  <path d="M120 0V210M15 105H225M46 31L194 179M194 31L46 179" stroke-opacity=".25"/>
-  <path d="M120 22L203 105L120 188L37 105Z" stroke-width="1.5"/>
-  <circle cx="120" cy="105" r="8" fill="#B6F36A" stroke="none"/>
-  <circle cx="203" cy="105" r="4" fill="#B6F36A" stroke="none"/>
-  <circle cx="37" cy="105" r="4" fill="#B6F36A" stroke="none"/>
-</g>
-<g font-family="Arial, Helvetica, sans-serif" font-weight="700">
-  <text x="58" y="157" font-size="22" fill="#B6F36A" letter-spacing="5">SIMBI.EXE</text>
-  <text x="54" y="235" font-size="66" fill="#F0F5EF" letter-spacing="-2">BEYOND</text>
-  <text x="54" y="305" font-size="66" fill="#B6F36A" letter-spacing="-2">THE CODE.</text>
-</g>
-<text x="61" y="365" font-family="monospace" font-size="14" fill="#B9C5C0" letter-spacing="2">A MULTIDISCIPLINARY TECH BUILDER</text>
-<rect x="58" y="79" width="48" height="3" rx="1.5" fill="#B6F36A"/>
-<circle cx="1120" cy="355" r="3" fill="#B6F36A">
-  <animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/>
-</circle>
+<path d="M50 500H1150" stroke="#26373D"/>
+<text x="52" y="535" fill="#8B9AA2" font-family="monospace" font-size="13" letter-spacing="2">01 / EXPLORE THE WORKSPACE</text>
+<text x="1145" y="535" text-anchor="end" fill="#B6F36A" font-family="monospace" font-size="13">SCROLL TO ENTER ↓</text>
 </svg>
