@@ -8,6 +8,6 @@
 6. Your interactive studio should be published at:
    `https://Belise-MS.github.io/Belise-MS/`
 
-Before publishing, update project URLs in `docs/index.html` if your actual repository names differ. The six links are currently placeholders. The terminal supports: `help`, `whoami`, `projects`, `stack`, `contact`, `clear`. The Skills Universe rotates through six skill groups automatically; visitors can also use the arrow controls.
+Before publishing, update project URLs in `docs/index.html` if your actual repository names differ. The six links are currently placeholders. The terminal supports: `help`, `whoami`, `projects`, `stack`, `contact`, `clear`. The Skills Universe displays eight core skills directly, with the wider skill areas still available through the terminal `stack` command.
 
 GitHub profile READMEs cannot run JavaScript. The interactive terminal therefore lives on GitHub Pages, while the profile README links to it. The README project cards are clickable image links.

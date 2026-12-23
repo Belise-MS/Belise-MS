@@ -32,7 +32,7 @@
 
 ## `02 / WORKSHOP`
 
-<a href="https://belise-ms.github.io/Belise-MS/#stack"><img src="assets/skills-universe.svg" width="100%" alt=" Skills Universe — open the interactive rotating skill orbit"/></a>
+<a href="https://belise-ms.github.io/Belise-MS/#stack"><img src="assets/skills-universe.svg" width="100%" alt="Core technology skills and areas of exploration"/></a>
 
 <sub>Currently studying Software Programming & Embedded Systems at Rwanda Coding Academy.</sub>
 
@@ -42,6 +42,8 @@
 
 <a href="mailto:simbibelyze09@gmail.com"><img src="https://img.shields.io/badge/EMAIL-101820?style=for-the-badge&logo=gmail&logoColor=B6F36A" alt="Email"/></a>
 <a href="https://github.com/Belise-MS"><img src="https://img.shields.io/badge/GITHUB-101820?style=for-the-badge&logo=github&logoColor=B6F36A" alt="GitHub"/></a>
+
+**MAKE IDEAS TANGIBLE.**
 
 </div>
 

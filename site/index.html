@@ -13,29 +13,22 @@ section{padding:55px 0;border-top:1px solid var(--line)}h2{font-size:30px;letter
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding:50px 0}.terminal{transform:none}.projects{grid-template-columns:1fr}.contact{display:block}.nav a{margin-left:10px}.nav .links{display:flex;gap:8px;flex-wrap:wrap}}
 
 /* SKILLS UNIVERSE */
-.universe{position:relative;isolation:isolate;min-height:440px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,#172b2a 0,#0d171c 42%,#091015 76%);display:grid;place-items:center;padding:28px}
-.universe:before,.universe:after{content:"";position:absolute;border:1px solid #b6f36a18;border-radius:50%;pointer-events:none}
-.universe:before{width:390px;height:390px}.universe:after{width:510px;height:510px;border-color:#b6f36a0d}
-.space-dust{position:absolute;inset:0;opacity:.6;background-image:radial-gradient(#b6f36a 1px,transparent 1px),radial-gradient(#dce9e1 1px,transparent 1px);background-size:73px 73px,113px 113px;background-position:12px 19px,43px 61px;mask-image:linear-gradient(transparent,#000 18%,#000 82%,transparent)}
-.planet-core{position:relative;z-index:2;width:158px;height:158px;border-radius:50%;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 32% 27%,#d5ff9c 0,#8acb55 12%,#315b3c 38%,#142b2c 68%,#071116 100%);box-shadow:inset -18px -16px 35px #02090b, inset 8px 8px 22px #e0ff9b55,0 0 45px #9eea5b30,0 0 100px #b6f36a14}
-.planet-core:before{content:"";position:absolute;inset:-17px -35px;border:1px solid #b6f36a9c;border-radius:50%;transform:rotate(-24deg);box-shadow:0 0 18px #b6f36a20}
-.planet-core:after{content:"";position:absolute;inset:18px 10px;border-top:1px solid #d8ffae55;border-bottom:1px solid #d8ffae22;border-radius:50%;transform:rotate(-35deg)}
-.planet-label{position:relative;z-index:2;font:700 13px/1.5 ui-monospace,Consolas,monospace;letter-spacing:1.6px;color:#efffe1;text-shadow:0 1px 8px #000}
-.orbit{position:absolute;z-index:3;width:1px;height:1px;animation:orbitSpin 24s linear infinite}
-.orbit-node{position:absolute;left:0;top:0;transform:translate(-50%,-50%);white-space:nowrap;border:1px solid #526c51;background:#101c20ed;color:#e8f3e9;border-radius:999px;padding:9px 13px;font:11px ui-monospace,Consolas,monospace;letter-spacing:.3px;box-shadow:0 5px 22px #0008;animation:orbitCounter 24s linear infinite;transition:border-color .2s,background .2s}
-.orbit-node:nth-child(1){transform:translate(-50%,-50%) rotate(0deg)} 
-.orbit-node:hover{border-color:var(--lime);background:#1c2b24}
-@keyframes orbitSpin{to{transform:rotate(360deg)}}@keyframes orbitCounter{to{rotate:-360deg}}
-.universe-meta{position:absolute;left:22px;right:22px;bottom:18px;display:flex;justify-content:space-between;align-items:center;gap:12px;font:10px ui-monospace,Consolas,monospace;letter-spacing:1.3px;color:#83958f}
-.universe-meta strong{color:var(--lime);font-weight:600}
-.universe-controls{display:flex;align-items:center;gap:8px}
-.universe-controls button{width:30px;height:30px;border:1px solid #40544b;border-radius:50%;background:#101b1d;color:var(--lime);cursor:pointer;font-size:16px}
-.universe-controls button:hover{border-color:var(--lime);background:#1a2b22}
-.universe-dots{display:flex;gap:5px}.universe-dots i{display:block;width:5px;height:5px;border-radius:50%;background:#53645d}.universe-dots i.active{background:var(--lime);box-shadow:0 0 8px #b6f36a}
+.universe{position:relative;isolation:isolate;min-height:390px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,#172b2a 0,#0d171c 42%,#091015 76%);padding:48px 42px 58px}
+.universe:before,.universe:after{content:"";position:absolute;left:50%;top:48%;border:1px solid #b6f36a20;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%) rotate(-18deg)}
+.universe:before{width:78%;height:190px}.universe:after{width:92%;height:270px;border-color:#b6f36a10;transform:translate(-50%,-50%) rotate(14deg)}
+.space-dust{position:absolute;inset:0;opacity:.55;background-image:radial-gradient(#b6f36a 1px,transparent 1px),radial-gradient(#dce9e1 1px,transparent 1px);background-size:73px 73px,113px 113px;background-position:12px 19px,43px 61px;pointer-events:none}
+.skills-heading{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;font:11px ui-monospace,Consolas,monospace;letter-spacing:2px;color:#91a29b}
+.skills-heading strong{color:var(--lime);font-weight:500}
+.skills-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.skill-tile{min-height:83px;display:flex;flex-direction:column;justify-content:center;gap:8px;padding:15px 17px;border:1px solid #40534a;border-radius:12px;background:linear-gradient(145deg,#142127ed,#0c1519ed);box-shadow:0 8px 25px #0003;transition:transform .2s,border-color .2s,background .2s}
+.skill-tile:hover{transform:translateY(-4px);border-color:var(--lime);background:#172820}
+.skill-tile b{font:600 15px ui-monospace,Consolas,monospace;color:#efffe1;letter-spacing:.3px}
+.skill-tile span{font:10px ui-monospace,Consolas,monospace;color:#91a29b;letter-spacing:1px}
 .universe-caption{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:15px;color:#899a96;font:11px ui-monospace,Consolas,monospace;letter-spacing:1px}
 .universe-caption strong{color:var(--lime);font-weight:500}
-@media(max-width:600px){.universe{min-height:365px;padding:15px}.universe:before{width:270px;height:270px}.universe:after{width:350px;height:350px}.planet-core{width:118px;height:118px}.orbit-node{padding:7px 9px;font-size:10px}.universe-meta{left:13px;right:13px;bottom:12px;font-size:9px}.universe-caption{align-items:flex-start;flex-direction:column;gap:6px}}
-@media(prefers-reduced-motion:reduce){.orbit,.orbit-node{animation:none!important}}
+@media(max-width:760px){.universe{padding:30px 20px 42px;min-height:0}.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.universe:before{width:90%;height:75%}.universe:after{width:105%;height:95%}}
+@media(max-width:420px){.skills-grid{gap:9px}.skill-tile{min-height:72px;padding:12px}.skill-tile b{font-size:13px}.skill-tile span{font-size:9px}.universe-caption{align-items:flex-start;flex-direction:column;gap:6px}}
+
 
 </style></head>
 <body><div class="wrap">
@@ -44,13 +37,21 @@ section{padding:55px 0;border-top:1px solid var(--line)}h2{font-size:30px;letter
 <div class="terminal"><div class="bar"><span class="dots">● ● ●</span>simbi@studio:~</div><div class="screen"><div class="output" id="output">SIMBI.EXE interactive shell<br>Type <span class="lime">help</span> to see available commands.</div><div class="inputline"><span class="prompt">visitor@simbi:~$</span><input id="cmd" autocomplete="off" aria-label="Terminal command" placeholder="type help and press enter"></div><div class="hint">TRY: help · whoami · projects · stack · contact · clear</div></div></div></header>
 <section id="projects"><div class="eyebrow">01 / PROJECT ARCHIVE</div><h2>Experiments with a direction.</h2><div class="projects" id="projectGrid"></div></section>
 <section id="stack"><div class="eyebrow">02 / SKILLS UNIVERSE</div><h2>A universe of things I build.</h2>
-<div class="universe" aria-label="Animated orbit of technology skills">
+<div class="universe" aria-label="Main technology skills and areas of exploration">
   <div class="space-dust"></div>
-  <div class="orbit" id="skillOrbit" aria-live="polite"></div>
-  <div class="planet-core"><div class="planet-label">SIMBI<br><span class="lime">.EXE</span></div></div>
-  <div class="universe-meta"><span><strong id="skillIndex">01 / 06</strong> &nbsp;·&nbsp; <span id="skillCategory">PROGRAMMING</span></span><div class="universe-controls"><div class="universe-dots" id="skillDots" aria-hidden="true"></div><button type="button" id="skillPrev" aria-label="Previous skill group">‹</button><button type="button" id="skillNext" aria-label="Next skill group">›</button></div></div>
+  <div class="skills-heading"><strong>CORE TOOLKIT</strong><span>SELECTED SKILLS / 08</span></div>
+  <div class="skills-grid">
+    <div class="skill-tile"><b>JAVA</b><span>PROGRAMMING</span></div>
+    <div class="skill-tile"><b>PHP</b><span>PROGRAMMING</span></div>
+    <div class="skill-tile"><b>PYTHON</b><span>PROGRAMMING</span></div>
+    <div class="skill-tile"><b>C / C++</b><span>PROGRAMMING</span></div>
+    <div class="skill-tile"><b>JAVASCRIPT</b><span>WEB DEVELOPMENT</span></div>
+    <div class="skill-tile"><b>HTML / CSS</b><span>WEB DEVELOPMENT</span></div>
+    <div class="skill-tile"><b>SQL</b><span>DATABASES</span></div>
+    <div class="skill-tile"><b>ESP32</b><span>EMBEDDED SYSTEMS</span></div>
+  </div>
 </div>
-<div class="universe-caption"><span>ROTATING THROUGH MY TOOLKIT</span><strong>LEARNING · BUILDING · EXPERIMENTING</strong></div>
+<div class="universe-caption"><span>THE FOUNDATIONS I KEEP BUILDING ON</span><strong>LEARNING · BUILDING · EXPLORING</strong></div>
 </section>
 <section id="contact"><div class="eyebrow">03 / OPEN CHANNEL</div><div class="contact"><div><h2>Have a good problem?</h2><p style="color:#aebbb7;margin:0">Let's make something worth using.</p></div><a class="button" href="mailto:simbibelyze09@gmail.com">SEND TRANSMISSION ↗</a></div></section>
 <footer class="foot"><span>SIMBI.EXE / END OF TRANSMISSION</span><a href="https://github.com/Belise-MS">GITHUB ↗</a></footer></div>
@@ -72,36 +73,6 @@ const skillGroups=[
   {name:"COMPUTER SCIENCE",skills:["OOP","Data Structures","Algorithms","Networking","Software Engineering"]},
   {name:"EXPLORATION",skills:["Cybersecurity","Web3","3D Modelling","Data Analysis","AI / ML"]}
 ];
-let activeSkillGroup=0;
-const orbit=document.getElementById("skillOrbit");
-const skillCategory=document.getElementById("skillCategory");
-const skillIndex=document.getElementById("skillIndex");
-const skillDots=document.getElementById("skillDots");
-function renderSkillGroup(){
-  const group=skillGroups[activeSkillGroup];
-  const count=group.skills.length;
-  const radius=window.innerWidth<600?132:190;
-  orbit.innerHTML=group.skills.map((skill,i)=>{
-    const angle=(360/count)*i-90;
-    return `<span class="orbit-node" style="transform:translate(-50%,-50%) rotate(${angle}deg) translateX(${radius}px) rotate(${-angle}deg)">${skill}</span>`;
-  }).join("");
-  // The orbit container rotates; nodes keep their labels upright.
-  orbit.style.width="0";orbit.style.height="0";
-  orbit.style.animation="none";void orbit.offsetWidth;orbit.style.animation="";
-  skillCategory.textContent=group.name;
-  skillIndex.textContent=String(activeSkillGroup+1).padStart(2,"0")+" / 06";
-  skillDots.innerHTML=skillGroups.map((_,i)=>`<i class="${i===activeSkillGroup?"active":""}"></i>`).join("");
-}
-function moveSkillGroup(step){activeSkillGroup=(activeSkillGroup+step+skillGroups.length)%skillGroups.length;renderSkillGroup();}
-document.getElementById("skillPrev").addEventListener("click",()=>moveSkillGroup(-1));
-document.getElementById("skillNext").addEventListener("click",()=>moveSkillGroup(1));
-let skillTimer=setInterval(()=>moveSkillGroup(1),5200);
-const universe=document.querySelector(".universe");
-universe.addEventListener("mouseenter",()=>clearInterval(skillTimer));
-universe.addEventListener("mouseleave",()=>{clearInterval(skillTimer);skillTimer=setInterval(()=>moveSkillGroup(1),5200);});
-universe.addEventListener("focusin",()=>clearInterval(skillTimer));
-universe.addEventListener("focusout",()=>{clearInterval(skillTimer);skillTimer=setInterval(()=>moveSkillGroup(1),5200);});
-renderSkillGroup();
 const input=document.getElementById("cmd"),out=document.getElementById("output");
 const responses={
 help:"Available commands:\n  whoami    identify the operator\n  projects  list the project archive\n  stack     show workshop tools\n  contact   show contact route\n  clear     clear terminal",
