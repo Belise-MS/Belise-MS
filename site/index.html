@@ -11,13 +11,47 @@ a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.na
 .terminal{background:#10191f;border:1px solid #536b67;border-radius:18px;box-shadow:18px 22px 0 #0c1418,0 30px 90px #0008;transform:rotate(-5deg);overflow:hidden;transition:.35s}.terminal:hover{transform:rotate(-1deg) translateY(-5px)}.bar{padding:13px 17px;border-bottom:1px solid var(--line);font:12px monospace;color:var(--muted)}.dots{color:var(--lime);margin-right:12px}.screen{padding:24px;font:14px/2 monospace;min-height:260px}.prompt{color:var(--lime)}.inputline{display:flex;gap:9px}.inputline input{flex:1;background:transparent;border:0;outline:0;color:var(--text);font:inherit;min-width:0}.output{color:#b9c7c1;white-space:pre-wrap;min-height:95px}.hint{font:11px monospace;color:#72848a;margin-top:12px}
 section{padding:55px 0;border-top:1px solid var(--line)}h2{font-size:30px;letter-spacing:-1px;margin:8px 0 28px}.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{position:relative;display:block;padding:25px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,#142128,#0d151a);transition:.25s;overflow:hidden}.card:hover{transform:translateY(-6px);border-color:var(--lime);box-shadow:0 16px 45px #0006}.card:after{content:"↗";position:absolute;right:24px;top:22px;color:var(--lime);font-size:22px}.num{font:12px monospace;color:var(--lime)}.card h3{font-size:25px;margin:14px 0 5px}.card p{color:#aebbb7;margin:0 0 18px}.tech{font:11px monospace;letter-spacing:1px;color:var(--lime)}.toolbox{display:flex;gap:10px;flex-wrap:wrap}.tool{border:1px solid var(--line);border-radius:9px;padding:10px 14px;background:#111b20;font:12px monospace;color:#d8e2dd}.contact{padding:38px;border-radius:18px;background:linear-gradient(120deg,#17262b,#0e171b);border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:20px}.button{display:inline-block;border:1px solid var(--lime);padding:12px 17px;border-radius:8px;color:var(--lime);font:12px monospace;letter-spacing:1px}.foot{padding:30px 0;color:#718189;font:11px monospace;display:flex;justify-content:space-between}
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding:50px 0}.terminal{transform:none}.projects{grid-template-columns:1fr}.contact{display:block}.nav a{margin-left:10px}.nav .links{display:flex;gap:8px;flex-wrap:wrap}}
+
+/* SKILLS UNIVERSE */
+.universe{position:relative;isolation:isolate;min-height:440px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,#172b2a 0,#0d171c 42%,#091015 76%);display:grid;place-items:center;padding:28px}
+.universe:before,.universe:after{content:"";position:absolute;border:1px solid #b6f36a18;border-radius:50%;pointer-events:none}
+.universe:before{width:390px;height:390px}.universe:after{width:510px;height:510px;border-color:#b6f36a0d}
+.space-dust{position:absolute;inset:0;opacity:.6;background-image:radial-gradient(#b6f36a 1px,transparent 1px),radial-gradient(#dce9e1 1px,transparent 1px);background-size:73px 73px,113px 113px;background-position:12px 19px,43px 61px;mask-image:linear-gradient(transparent,#000 18%,#000 82%,transparent)}
+.planet-core{position:relative;z-index:2;width:158px;height:158px;border-radius:50%;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 32% 27%,#d5ff9c 0,#8acb55 12%,#315b3c 38%,#142b2c 68%,#071116 100%);box-shadow:inset -18px -16px 35px #02090b, inset 8px 8px 22px #e0ff9b55,0 0 45px #9eea5b30,0 0 100px #b6f36a14}
+.planet-core:before{content:"";position:absolute;inset:-17px -35px;border:1px solid #b6f36a9c;border-radius:50%;transform:rotate(-24deg);box-shadow:0 0 18px #b6f36a20}
+.planet-core:after{content:"";position:absolute;inset:18px 10px;border-top:1px solid #d8ffae55;border-bottom:1px solid #d8ffae22;border-radius:50%;transform:rotate(-35deg)}
+.planet-label{position:relative;z-index:2;font:700 13px/1.5 ui-monospace,Consolas,monospace;letter-spacing:1.6px;color:#efffe1;text-shadow:0 1px 8px #000}
+.orbit{position:absolute;z-index:3;width:1px;height:1px;animation:orbitSpin 24s linear infinite}
+.orbit-node{position:absolute;left:0;top:0;transform:translate(-50%,-50%);white-space:nowrap;border:1px solid #526c51;background:#101c20ed;color:#e8f3e9;border-radius:999px;padding:9px 13px;font:11px ui-monospace,Consolas,monospace;letter-spacing:.3px;box-shadow:0 5px 22px #0008;animation:orbitCounter 24s linear infinite;transition:border-color .2s,background .2s}
+.orbit-node:nth-child(1){transform:translate(-50%,-50%) rotate(0deg)} 
+.orbit-node:hover{border-color:var(--lime);background:#1c2b24}
+@keyframes orbitSpin{to{transform:rotate(360deg)}}@keyframes orbitCounter{to{rotate:-360deg}}
+.universe-meta{position:absolute;left:22px;right:22px;bottom:18px;display:flex;justify-content:space-between;align-items:center;gap:12px;font:10px ui-monospace,Consolas,monospace;letter-spacing:1.3px;color:#83958f}
+.universe-meta strong{color:var(--lime);font-weight:600}
+.universe-controls{display:flex;align-items:center;gap:8px}
+.universe-controls button{width:30px;height:30px;border:1px solid #40544b;border-radius:50%;background:#101b1d;color:var(--lime);cursor:pointer;font-size:16px}
+.universe-controls button:hover{border-color:var(--lime);background:#1a2b22}
+.universe-dots{display:flex;gap:5px}.universe-dots i{display:block;width:5px;height:5px;border-radius:50%;background:#53645d}.universe-dots i.active{background:var(--lime);box-shadow:0 0 8px #b6f36a}
+.universe-caption{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:15px;color:#899a96;font:11px ui-monospace,Consolas,monospace;letter-spacing:1px}
+.universe-caption strong{color:var(--lime);font-weight:500}
+@media(max-width:600px){.universe{min-height:365px;padding:15px}.universe:before{width:270px;height:270px}.universe:after{width:350px;height:350px}.planet-core{width:118px;height:118px}.orbit-node{padding:7px 9px;font-size:10px}.universe-meta{left:13px;right:13px;bottom:12px;font-size:9px}.universe-caption{align-items:flex-start;flex-direction:column;gap:6px}}
+@media(prefers-reduced-motion:reduce){.orbit,.orbit-node{animation:none!important}}
+
 </style></head>
 <body><div class="wrap">
 <nav class="nav"><strong>SIMBI.EXE</strong><div class="links"><a href="#projects">PROJECTS</a><a href="#stack">TOOLBOX</a><a href="#contact">CONTACT</a></div></nav>
 <header class="hero"><div><div class="eyebrow">SOFTWARE / EMBEDDED / EXPERIMENTS</div><h1>Ideas are<br>just the <span class="lime">start.</span></h1><p>I'm Simbi Belise. I build across software and the physical world, learning by making things real.</p><div class="tag">RWANDA · RCA / SOFTWARE PROGRAMMING & EMBEDDED SYSTEMS</div></div>
 <div class="terminal"><div class="bar"><span class="dots">● ● ●</span>simbi@studio:~</div><div class="screen"><div class="output" id="output">SIMBI.EXE interactive shell<br>Type <span class="lime">help</span> to see available commands.</div><div class="inputline"><span class="prompt">visitor@simbi:~$</span><input id="cmd" autocomplete="off" aria-label="Terminal command" placeholder="type help and press enter"></div><div class="hint">TRY: help · whoami · projects · stack · contact · clear</div></div></div></header>
 <section id="projects"><div class="eyebrow">01 / PROJECT ARCHIVE</div><h2>Experiments with a direction.</h2><div class="projects" id="projectGrid"></div></section>
-<section id="stack"><div class="eyebrow">02 / WORKSHOP</div><h2>Tools in the workshop.</h2><div class="toolbox" id="toolbox"></div></section>
+<section id="stack"><div class="eyebrow">02 / SKILLS UNIVERSE</div><h2>A universe of things I build.</h2>
+<div class="universe" aria-label="Animated orbit of technology skills">
+  <div class="space-dust"></div>
+  <div class="orbit" id="skillOrbit" aria-live="polite"></div>
+  <div class="planet-core"><div class="planet-label">SIMBI<br><span class="lime">.EXE</span></div></div>
+  <div class="universe-meta"><span><strong id="skillIndex">01 / 06</strong> &nbsp;·&nbsp; <span id="skillCategory">PROGRAMMING</span></span><div class="universe-controls"><div class="universe-dots" id="skillDots" aria-hidden="true"></div><button type="button" id="skillPrev" aria-label="Previous skill group">‹</button><button type="button" id="skillNext" aria-label="Next skill group">›</button></div></div>
+</div>
+<div class="universe-caption"><span>ROTATING THROUGH MY TOOLKIT</span><strong>LEARNING · BUILDING · EXPERIMENTING</strong></div>
+</section>
 <section id="contact"><div class="eyebrow">03 / OPEN CHANNEL</div><div class="contact"><div><h2>Have a good problem?</h2><p style="color:#aebbb7;margin:0">Let's make something worth using.</p></div><a class="button" href="mailto:simbibelyze09@gmail.com">SEND TRANSMISSION ↗</a></div></section>
 <footer class="foot"><span>SIMBI.EXE / END OF TRANSMISSION</span><a href="https://github.com/Belise-MS">GITHUB ↗</a></footer></div>
 <script>
@@ -30,14 +64,50 @@ const projects=[
 ["06","BalanceBot","Sensor feedback and embedded control in a balancing robot.","C++ · ESP32 · MPU6050","https://github.com/Belise-MS/BalanceBot"]
 ];
 document.getElementById("projectGrid").innerHTML=projects.map(p=>`<a class="card" href="${p[4]}" target="_blank" rel="noopener"><div class="num">${p[0]} / PROJECT FILE</div><h3>${p[1]}</h3><p>${p[2]}</p><div class="tech">${p[3]}</div></a>`).join("");
-const tools=["JAVA","C++","PYTHON","JAVASCRIPT","C#","REACT","HTML / CSS","GIT","ESP32"];
-document.getElementById("toolbox").innerHTML=tools.map(t=>`<span class="tool">${t}</span>`).join("");
+const skillGroups=[
+  {name:"PROGRAMMING",skills:["Java","PHP","Python","C++","C","JavaScript","C#"]},
+  {name:"WEB DEVELOPMENT",skills:["HTML5","CSS3","JavaScript","React","Frontend"]},
+  {name:"DATABASES",skills:["SQL","Database Design","Database Management"]},
+  {name:"EMBEDDED SYSTEMS",skills:["ESP32","Microcontrollers","Sensors","IoT","Embedded C/C++"]},
+  {name:"COMPUTER SCIENCE",skills:["OOP","Data Structures","Algorithms","Networking","Software Engineering"]},
+  {name:"EXPLORATION",skills:["Cybersecurity","Web3","3D Modelling","Data Analysis","AI / ML"]}
+];
+let activeSkillGroup=0;
+const orbit=document.getElementById("skillOrbit");
+const skillCategory=document.getElementById("skillCategory");
+const skillIndex=document.getElementById("skillIndex");
+const skillDots=document.getElementById("skillDots");
+function renderSkillGroup(){
+  const group=skillGroups[activeSkillGroup];
+  const count=group.skills.length;
+  const radius=window.innerWidth<600?132:190;
+  orbit.innerHTML=group.skills.map((skill,i)=>{
+    const angle=(360/count)*i-90;
+    return `<span class="orbit-node" style="transform:translate(-50%,-50%) rotate(${angle}deg) translateX(${radius}px) rotate(${-angle}deg)">${skill}</span>`;
+  }).join("");
+  // The orbit container rotates; nodes keep their labels upright.
+  orbit.style.width="0";orbit.style.height="0";
+  orbit.style.animation="none";void orbit.offsetWidth;orbit.style.animation="";
+  skillCategory.textContent=group.name;
+  skillIndex.textContent=String(activeSkillGroup+1).padStart(2,"0")+" / 06";
+  skillDots.innerHTML=skillGroups.map((_,i)=>`<i class="${i===activeSkillGroup?"active":""}"></i>`).join("");
+}
+function moveSkillGroup(step){activeSkillGroup=(activeSkillGroup+step+skillGroups.length)%skillGroups.length;renderSkillGroup();}
+document.getElementById("skillPrev").addEventListener("click",()=>moveSkillGroup(-1));
+document.getElementById("skillNext").addEventListener("click",()=>moveSkillGroup(1));
+let skillTimer=setInterval(()=>moveSkillGroup(1),5200);
+const universe=document.querySelector(".universe");
+universe.addEventListener("mouseenter",()=>clearInterval(skillTimer));
+universe.addEventListener("mouseleave",()=>{clearInterval(skillTimer);skillTimer=setInterval(()=>moveSkillGroup(1),5200);});
+universe.addEventListener("focusin",()=>clearInterval(skillTimer));
+universe.addEventListener("focusout",()=>{clearInterval(skillTimer);skillTimer=setInterval(()=>moveSkillGroup(1),5200);});
+renderSkillGroup();
 const input=document.getElementById("cmd"),out=document.getElementById("output");
 const responses={
 help:"Available commands:\n  whoami    identify the operator\n  projects  list the project archive\n  stack     show workshop tools\n  contact   show contact route\n  clear     clear terminal",
 whoami:"Simbi Belise\nSoftware Programming & Embedded Systems\nRwanda Coding Academy",
 projects:projects.map(p=>p[1]+" — "+p[2]).join("\n"),
-stack:tools.join("  /  "),
+stack:skillGroups.map(g=>g.name+": "+g.skills.join(", ")).join("\n"),
 contact:"Email: simbibelyze09@gmail.com\nGitHub: github.com/Belise-MS",
 };
 input.addEventListener("keydown",e=>{if(e.key!=="Enter")return;const c=input.value.trim().toLowerCase();if(c==="clear"){out.textContent="";}else{out.textContent=(responses[c]||"Command not found. Type 'help' to explore the shell.");}input.value="";});
