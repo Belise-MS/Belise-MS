@@ -1,0 +1,16 @@
+SIMBI.EXE — GitHub Profile Setup
+
+1. Find your GitHub username.
+2. Create a PUBLIC repository named exactly the same as your username.
+   Example: username `octocat` -> repository `octocat`.
+3. Upload README.md and the complete assets/ folder.
+4. In README.md, replace every YOUR_GITHUB_USERNAME with your username.
+5. Replace YOUR_LINKEDIN and YOUR_EMAIL with links you actually want public.
+6. Check the project repository URLs. Rename/remove cards if those repositories are not public or use different names.
+7. Commit. GitHub will display the README on your profile.
+
+Notes:
+- The SVG assets are included locally in assets/.
+- GitHub profile READMEs do not run arbitrary JavaScript or custom CSS. The terminal is an animated-looking SVG, not a real command prompt.
+- GitHub stats and streak cards rely on external services; they may occasionally be unavailable.
+- Keep private contact details off a public profile. Use a professional email address if possible.
