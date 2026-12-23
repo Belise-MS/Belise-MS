@@ -32,7 +32,7 @@
 
 ## `02 / WORKSHOP`
 
-<a href="https://belise-ms.github.io/Belise-MS/#stack"><img src="assets/skills-universe.svg" width="100%" alt="SIMBI.EXE Skills Universe — open the interactive rotating skill orbit"/></a>
+<a href="https://belise-ms.github.io/Belise-MS/#stack"><img src="assets/skills-universe.svg" width="100%" alt=" Skills Universe — open the interactive rotating skill orbit"/></a>
 
 <sub>Currently studying Software Programming & Embedded Systems at Rwanda Coding Academy.</sub>
 
