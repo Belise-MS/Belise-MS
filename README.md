@@ -210,16 +210,23 @@ An embedded robotics project exploring sensor feedback and self-balancing contro
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Belise-MS&show_icons=true&hide_border=true&bg_color=0D141A&title_color=B6F36A&text_color=D5DED8&icon_color=B6F36A&ring_color=B6F36A&include_all_commits=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Belise-MS&layout=compact&hide_border=true&bg_color=0D141A&title_color=B6F36A&text_color=D5DED8" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Belise-MS&show_icons=true&hide_border=true&bg_color=0D141A&title_color=B6F36A&text_color=D5DED8&icon_color=B6F36A&include_all_commits=true&count_private=true" alt="GitHub statistics" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Belise-MS&layout=compact&hide_border=true&bg_color=0D141A&title_color=B6F36A&text_color=D5DED8&langs_count=8" alt="Most used languages" />
 
 <br/>
 
-<img width="95%" src="https://streak-stats.demolab.com?user=Belise-MS&hide_border=true&background=0D141A&ring=B6F36A&fire=B6F36A&currStreakLabel=B6F36A&sideLabels=D5DED8&dates=84939A&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+<img width="95%" src="https://streak-stats.demolab.com?user=Belise-MS&theme=transparent&hide_border=true&background=0D141A&ring=B6F36A&fire=B6F36A&currStreakLabel=B6F36A&sideLabels=D5DED8&dates=84939A&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+
+<br/>
+
+<a href="https://github.com/Belise-MS?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-101820?style=for-the-badge&logo=github&logoColor=B6F36A" />
+</a>
 
 </div>
 
-<sub>Stats are supplied by third-party services and may occasionally be unavailable or delayed. Language charts reflect repository code, not a definitive measure of skill.</sub>
+<sub> yuuuuuuuuuup .</sub>
 
 ## `06 / TRANSMISSION.PORTAL`
 
